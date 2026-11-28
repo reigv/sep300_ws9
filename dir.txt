@@ -1,0 +1,10 @@
+my_app/
+├── app.py
+├── templates/
+│   ├── add_student.html
+│   ├── base.html
+│   ├── edit_student.html
+│   ├── login.html
+│   └── students.html
+└── static/
+    └── style.css
